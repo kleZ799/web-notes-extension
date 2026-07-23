@@ -1,0 +1,102 @@
+#site-notes-root {
+  all: initial;
+}
+
+.site-notes-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483646;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.35);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #e2e8f0;
+  background: #0f172a;
+  border: 1px solid #334155;
+}
+
+.site-notes-panel.collapsed .site-notes-body {
+  display: none;
+}
+
+.site-notes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #111827;
+  cursor: pointer;
+  user-select: none;
+}
+
+.site-notes-title-wrap {
+  min-width: 0;
+}
+
+.site-notes-label {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+.site-notes-site {
+  font-size: 14px;
+  font-weight: 700;
+  color: #38bdf8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-notes-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.site-notes-actions button {
+  border: 0;
+  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  background: #1e293b;
+  color: #e2e8f0;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.site-notes-body {
+  padding: 10px 12px 12px;
+}
+
+.site-notes-textarea {
+  width: 100%;
+  min-height: 140px;
+  resize: vertical;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 10px;
+  background: #0b1220;
+  color: #e2e8f0;
+  font: 13px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+.site-notes-textarea:focus {
+  outline: 2px solid rgba(56, 189, 248, 0.35);
+  border-color: #38bdf8;
+}
+
+.site-notes-status {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.site-notes-panel.hidden {
+  display: none;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site Notes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="side-panel">
+    <div class="app">
+      <div class="header">
+        <div class="site-label">Notes for</div>
+        <div id="site-name" class="site-name">Loading...</div>
+        <div id="page-title" class="page-title"></div>
+      </div>
+
+      <textarea id="notes" placeholder="Write notes for this website..."></textarea>
+
+      <div class="footer">
+        <div id="status" class="status">Loading...</div>
+        <button id="open-side-panel" class="secondary" type="button">Refresh</button>
+      </div>
+
+      <p class="hint">
+        Keep this panel open while browsing. Notes switch automatically when you change tabs or visit another site.
+      </p>
+    </div>
+
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>
